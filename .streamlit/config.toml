@@ -1,0 +1,16 @@
+# Configuration file for Hugging Face Spaces deployment
+
+# Python version specification
+python_requires = ">=3.9"
+
+# Streamlit configuration
+[tool.streamlit]
+theme.primaryColor = "#667eea"
+theme.backgroundColor = "#ffffff"
+theme.secondaryBackgroundColor = "#f0f2f6"
+theme.textColor = "#262730"
+
+# Server configuration for production
+server.headless = true
+server.enableCORS = false
+server.enableXsrfProtection = false

@@ -1,0 +1,27 @@
+# Hugging Face Spaces deployment configuration
+
+# Gradio/Streamlit app files
+app.py
+
+# Dependencies
+requirements.txt
+
+# Source code
+src/
+*.py
+
+# Documentation
+README.md
+LICENSE
+
+# Docker configuration
+Dockerfile
+
+# Exclude unnecessary files
+!.git
+!.gitignore
+!__pycache__
+!*.pyc
+!.DS_Store
+!test/
+!*.log
